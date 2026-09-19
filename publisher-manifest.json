@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "51001d8ad0a15587360ef85b",
+  "owner": "whnvcvtrg",
+  "repo": "page-e23ddde958cd38eb52e08434",
+  "title": "百草园(NSFWCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e23ddde958cd38eb52e08434",
+      "a": "百草园(NSFWCloud)",
+      "b": "免费订阅clash节点",
+      "entity": "百草园(NSFWCloud)",
+      "brand": "百草园(NSFWCloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "efbc5fb17478967e80201940c109d7f2725f9001390dc6f626d0bcb15832fa77",
+      "content": {
+        "primary_entity": "百草园(NSFWCloud)",
+        "keyword1": "百草园(NSFWCloud)",
+        "keyword2": "免费订阅clash节点",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择适合的客户端，再配合订阅配置使用。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "先确认设备数量和流量需求，再对比百草园(NSFWCloud)套餐即可开始订阅。",
+          "AI_CLOSING_TITLE": "选对套餐，顺畅连接",
+          "AI_DESCRIPTION": "，覆盖 Windows、macOS、Android、iOS 等常用平台，按设备系统挑选 Clash、Shadowrocket、v2rayN 等客户端并导入套餐订阅，即可在手机、电脑与路由器上使用。百草园(NSFWCloud)提供基础版、旗舰版、团队版三档套餐，月付 15 元起，满足单人轻量到团队高带宽的不同场景。",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与订阅周期三个角度对比套餐，就能快速找到匹配档位。",
+          "AI_FEATURES_TITLE": "套餐怎么选",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，适合手机与笔记本日常浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备，含 IPLC 专线，兼顾流媒体与游戏。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备，支持企业定制路由与专属服务。",
+          "AI_FEATURE_TITLE_1": "按设备数量",
+          "AI_FEATURE_TITLE_2": "按使用场景",
+          "AI_FEATURE_TITLE_3": "按团队规模",
+          "AI_GUIDE_INTRO": "确认套餐、核对设备数量，再按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "百草园(NSFWCloud)提供多平台网络加速订阅，按设备数量与流量需求选择套餐，配合常用客户端导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖单人至团队",
+          "AI_HIGHLIGHT_2": "支持多平台客户端订阅",
+          "AI_HIGHLIGHT_3": "月付年付灵活选择",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备，按人数与流量挑档位。",
+          "AI_PLANS_TITLE": "按需对比套餐",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认常用设备系统与同时在线数量，判断是否满足套餐设备上限。",
+          "AI_STEP_TEXT_3": "参照对应客户端文档导入订阅，完成手机、电脑或路由器配置。",
+          "AI_STEP_TITLE_1": "选服务",
+          "AI_STEP_TITLE_2": "看适配",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_VISUAL_TITLE": "百草园多设备订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "如何选择适合自己的套餐？",
+          "AI_FAQ_ANSWER_1": "基础版适合3台设备以内、流量需求不高的用户；旗舰版适合需要流媒体解锁和游戏加速的5台设备用户；团队版适合20台设备以内的小型团队。",
+          "AI_FAQ_QUESTION_2": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_2": "年付方案价格更优惠，基础版年付150元，旗舰版年付350元，团队版年付850元，功能权益与月付一致，仅计费周期不同。",
+          "AI_FAQ_QUESTION_3": "支持哪些设备同时在线？",
+          "AI_FAQ_ANSWER_3": "基础版支持3台设备，旗舰版支持5台设备，团队版支持20台设备同时在线。超出数量可能导致连接受限。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "购买后获取订阅链接，在所选客户端的订阅管理功能中粘贴链接并更新，即可完成导入。具体步骤可参考对应客户端的使用文档。",
+          "AI_FAQ_QUESTION_5": "流量用完后怎么办？",
+          "AI_FAQ_ANSWER_5": "当月流量用尽后，可等待下月重置，或升级至更高档套餐以获取更多流量。团队版提供1000GB月流量，适合重度使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "17a1556c63e7816583fb3a9456211de33a88eb1c614b8da943424a15048324a8",
+    "sitemap.xml": "006979e9a7d844697b32128b1aeacef2fbe3b720dfbe598990064ab9b0cc1f7d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "3f442ca61502560b217493760b62808a6445345ed02d6e963a9ea05817558415"
+}
